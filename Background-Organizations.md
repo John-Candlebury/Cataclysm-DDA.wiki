@@ -11,7 +11,7 @@ An inter governmental organization formed alongside the rediscovery of FTL drive
 
 
 ### TsKBEM 
-A design bureau of the Soviet Union that was fairly prominent during the first interstellar expansion. The TskBEM  designed many of the landers, habitats, and robots that would be used to establish the first extrasolar colonies. Adapted or even original TsKBEM designs are still commonly seen within recently settled frontier worlds, where their ubiquitous design specs and relative ease of fabrication make them attractive to less fortunate colonists.
+A design bureau of the Soviet Union that was fairly prominent during the hyperspace expansion. The TskBEM  designed many of the landers, habitats, and robots that would be used to establish the first extrasolar colonies. Adapted or even original TsKBEM designs are still commonly seen within recently settled frontier worlds, where their ubiquitous design specs and relative ease of fabrication make them attractive to less fortunate colonists.
 
 The original colony of Salus IV  was partly build using surplus TsKBEM technology, and surviving robots and infrastructure can still be found around the planet.
 
