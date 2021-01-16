@@ -31,4 +31,4 @@ All solar corporations are space industry giants, they build ships and orbital f
 Other smaller corporations mentioned within aftershock
 
 * Thistle Industries: An Earth based food and drink processing conglomerate. Briefly managed to patent the chemical formula of water in the late 21st century.
-* FoodCo: Same Company as Vanilla. 
+* FoodCo: A widely spread fast-food franchise from before the discontinuity. Can have a similar feel to its vanilla counterpart, with heavy branding around the word FOOD and FOODPERSON. 
