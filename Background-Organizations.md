@@ -16,9 +16,12 @@ A design bureau of the Soviet Union that was fairly prominent during the first i
 The original colony of Salus IV  was partly build using surplus TsKBEM technology, and surviving robots and infrastructure can still be found around the planet.
 
 # Solar Corporations
-Vast corporations and conglomerates that formed when outer space was privatized during Earth's early space age. 
+Vast corporations and conglomerates that formed when outer space was privatized during Earth's early space age. All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own private colonies, which in some cases, might span entire planets. 
 
-All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own private colonies, which in some cases, might span entire planets.
+The difference between the average, corporation and a Solar Corporation can be exemplified with as follows:
+* SpaceY owning the economic production of well populated  Galilean moon is a Solar Corporation.
+* SpaceY owning a large ciry in Ganymede and having a monopoly in space travel between it an Earth is a Solar Corporation in making.
+* SpaceY launching its own private missions to other planets is just a normal corporation.
 
 
 ###  Solar corporations currently mentioned within Aftershock
