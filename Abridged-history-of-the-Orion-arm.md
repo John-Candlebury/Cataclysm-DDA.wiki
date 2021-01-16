@@ -12,7 +12,7 @@ Unknown to us, the golden age of the hyperspace
 
 
 * An unknown alteration in spacetime allows for
-* 2109 Whately coorporation claims the Salus system and begins building a science outpost in Salus IV. Expecting only a brief 
+* 2109 Whately coorporation claims the Salus system and begins building a science outpost in Salus.
 
 ## The discontinuity (2120-2472)
 
@@ -20,6 +20,6 @@ Unknown to us, the golden age of the hyperspace
  
 ## Reclamation (2472-2529)
 
-* A research based on Earth discovers a new ftl drive.
+* A research initiativebased on Earth discovers a new ftl drive.
 
 ## The present (2529)
