@@ -2,24 +2,33 @@ This page list all the organizations that are mentioned in Aftershock back or th
 
 # Governments
 
-## USSR
+## The Powers of Earth
+Most actual earth governments crumbled or otherwise became unrecognizable during the FTL discontinuity, as such references to current governments should be avoided except for vague historical mentions. The currently active governments of Earth and the Solar System have no official presence in the frontier, and act mostly through ESCA.
+
+
+### Extra Solar Colonial Administration [ESCA] (better name pending)
+An inter governmental organization formed alongside the rediscovery of FTL drive technology, with the goal of reuniting the fractured human colonies of the first expansion.
+
 
 ### TsKBEM 
-A powerhouse of the first interstellar diaspora, the Soviet TsKBEM along. Adapted or even original TsKBEM designs are still commonly seen within recently settled frontier worlds, where their leaked design specs and relative ease of fabrication and
+A design bureau of the Soviet Union that was fairly prominent during the first interstellar expansion. The TskBEM  designed many of the landers, habitats, and robots that would be used to establish the first extrasolar colonies. Adapted or even original TsKBEM designs are still commonly seen within recently settled frontier worlds, where their ubiquitous design specs and relative ease of fabrication make them attractive to less fortunate colonists.
 
-## Extra Solar Colonial Administration [ESCA] (better name pending)
-An intergovermental organization composed by the most influential Goverments.  It claims 
+The original colony of Salus IV  was partly build using surplus TsKBEM technology, and surviving robots and infrastructure can still be found around the planet.
 
 # Solar Corporations
-Vast corporations and conglomerates that trace their origins to Earth's early space age. 
+Vast corporations and conglomerates that formed when outer space was privatized during Earth's early space age. 
+
+All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own private colonies, which in some cases, might span entire planets.
+
+
 ###  Solar corporations currently mentioned within Aftershock
-* **Wraitheon Industries ltd.** and provides miscelaneous militarysecurity services
-* 
+* **Wraitheon Industries ltd.** A solar corporation created after the merging of many ancient american defense contractors.  Best known for manufacturing advanced combat drones.  
+* **EINAC**
 * 
 * 
 
-## Other coorporations
-Other smaller coorporations mentioned within aftershock
+## Other corporations
+Other smaller corporations mentioned within aftershock
 
-* Thistle Industries: An Earth based food and drink processing conglomerate. briefly managed to patent the chemical formula of water in the late 21st century.
-* FoodCo: Same Company as Vanilla 
+* Thistle Industries: An Earth based food and drink processing conglomerate. Briefly managed to patent the chemical formula of water in the late 21st century.
+* FoodCo: Same Company as Vanilla. 
