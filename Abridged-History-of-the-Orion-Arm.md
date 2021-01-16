@@ -12,7 +12,6 @@ Although partial historical archives remain within war ravaged Earth and some of
 Humanity first develops hyperspace technology. Superluminal drives allow for the quick colonization of the orion arm, and in later years advances in hyperspace computing result in the creation of superintelligent AI systems, greatly propelling technological advances in the last decade before the discontinuity.  
 
 * 2079 The first autonomous FTL probe is launched from Earth.
-* 2122 A nosolar corporation launches the first crewed FTL ship, aimed towards a terrestrial 
 * 2139 Whately coorporation claims the Salus system and begins building a science outpost in Salus.
 * 2141 The first superintelligent hyperspace network is brought online.
 
