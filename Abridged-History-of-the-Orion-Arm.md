@@ -5,16 +5,18 @@ Although partial historical archives remain within war ravaged Earth and some of
 
 * The first Solar corporations are inaugurated by the governments of earth. They are chartered with regal and esoteric names like: "NASA", "United Nations Space Comitee","Kosmicheskaya programma SSSR", and "Soviet TsKBEM".
 * Using crude chemical rockets, ancient human governments and their solar corporations colonize the 8 planets of the solar system and the myriad of minor satellites within it. 
+* 2065 The hyperspace anomaly is first detected by gravitational-wave observatories within the solar system. 
 
+## The Hyperspace Expansion (2079-2150)
 
-## The Hyperspace Expansion (2049-2120)
-Unknown to us, the golden age of the hyperspace 
+Humanity first develops hyperspace technology. Superluminal drives allow for the quick colonization of the orion arm, and in later years advances in hyperspace computing result in the creation of superintelligent AI systems, greatly propelling technological advances in the last decade before the discontinuity.  
 
+* 2079 The first autonomous FTL probe is launched from Earth.
+* 2122 A nosolar corporation launches the first crewed FTL ship, aimed towards a terrestrial 
+* 2139 Whately coorporation claims the Salus system and begins building a science outpost in Salus.
+* 2141 The first superintelligent hyperspace network is brought online.
 
-* An unknown alteration in spacetime allows for
-* 2109 Whately coorporation claims the Salus system and begins building a science outpost in Salus.
-
-## The discontinuity (2120-2472)
+## The discontinuity (2150-2472)
 
 * The hyperspace anomaly ends as suddenly and mysteriously as it began. All ftl communications and AI technology is instantly interrupted, and thousands are doomed to a slow death when their ships are pulled out of hyperspace and into the interstellar void.
  
