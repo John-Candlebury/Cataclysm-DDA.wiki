@@ -20,12 +20,12 @@ Vast corporations and conglomerates that formed when outer space was privatized 
 
 The difference between the average, corporation and a Solar Corporation can be exemplified with as follows:
 * SpaceY owning the economic production of well populated  Galilean moon is a Solar Corporation.
-* SpaceY owning a large ciry in Ganymede and having a monopoly in space travel between it an Earth is a Solar Corporation in making.
+* SpaceY owning a large city in Ganymede and having a monopoly in space travel between it and Earth is a Solar Corporation in making.
 * SpaceY launching its own private missions to other planets is just a normal corporation.
 
 
 ###  Solar corporations currently mentioned within Aftershock
-* **Wraitheon Industries ltd.** A solar corporation created after the merging of many ancient american defense contractors.  Best known for manufacturing advanced combat drones.  
+* **Wraitheon Industries ltd.** A solar corporation created after the merging of many ancient American defense contractors.  Best known for manufacturing advanced combat drones.  
 * **EINAC**
 * 
 * 
