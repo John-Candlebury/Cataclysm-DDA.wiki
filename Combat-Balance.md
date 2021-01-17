@@ -2,11 +2,11 @@
 
 ## Damage types
 
-### Ballistic
+### Ballistic/Railguns
 
 
 ### Lasers
-Lasers are accurate long ranged weapons whose reduced projectile damage is compensated by their fast fire rates, lack of recoil and the ability to set foes on fire.
+Lasers are accurate mid-range weapons whose reduced projectile damage is compensated by their fast fire rates, lack of recoil and the ability to set foes on fire. Lasers are the most common type of energy weapon and also the most versatile. Their magazines are heavier than the ballistic equivalents, but are fully interchangeable between weapons.
 
 Another important factor to consider is that lasers are the principal 'renewable' weapon type, they require only energy to be fired and their power cells might be recharged using vehicles or by visiting active settlements. 
 
@@ -36,8 +36,8 @@ Light weapons have an average damage output of less than 25 damage per 100 moves
 The balance of new weapons and monsters is best judged against these three test cases:
 
 Start as an espatier (for the ranged bionics) set 6 to all skills and keep your stats at 8. The weapons to test are the following:
-* ight weapon: Ump45 (25 round mag) .45 fmj
+* Light weapon: Ump45 (25 round mag) .45 fmj
 * Medium weapon: RM88 (50 round mag) 8x40mm 
 * Heavy Weapon: Milkor MLG with 40x46mm m433/ alien lune.
 
-Each of these represents the strongest weapon that would be admissible in each categorry
+Each of these represents the strongest weapon that would be admissible in each category
