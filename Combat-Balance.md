@@ -3,7 +3,7 @@
 ## Damage types
 
 ### Ballistic/Railguns
-Ballistic weapons are the most common. They offer the highest maximum range of all weapons and above average damage per projectile. Compared to energy weapons they are more straightforward to use, with no marked weaknesses or strengths that should be worked around.
+Ballistic weapons are the most common. They offer the highest maximum range of all weapons and above average damage per projectile and are also the lightest. Compared to energy weapons they are more straightforward to use, with no marked weaknesses or strengths that should be worked around.
 
 ### Lasers
 Lasers are accurate mid-range weapons whose reduced projectile damage is compensated by their fast fire rates, lack of recoil and the ability to set foes on fire. Lasers are the most common type of energy weapon and also the most versatile. Their magazines are heavier than the ballistic equivalents, but are fully interchangeable between weapons.
