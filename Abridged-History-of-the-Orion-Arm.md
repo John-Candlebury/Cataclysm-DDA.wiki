@@ -14,14 +14,14 @@ During the Hyperspace Expansion age, Humanity develops the first FTL drive, the 
 * Near the start of the Hyperspace Expansion in 2082 the first successful test for the Superluminal Engine occurred, and the first man-made object, an autonomous probe was launched and reaches Alpha Centauri.
 * A massive colonization craze occurs as systems are claimed by governments, solar corporations, IGO, and NGO and colonized.
 * Near the middle of the colonization craze in 2102, the Whately Corporation claims the Salus System and begins building a science outpost on the viable planets.
-* In the end of the Hyperspace Expansion in 2110, the first hyper intelligent AI system is turned on, after years of testing. The model and construction is subsequently copied and constructed in several urban systems, and greatly increases both the living standard, but greatly accelerating research and aiding in governmental bureaucratic work.
+* In the end of the Hyperspace Expansion in 2110, the first hyper intelligent AI system is turned on, after years of testing. The model and construction is subsequently copied and constructed in several urban systems, which lead to massive increases in the living standard and greatly accelerating research and aiding in governmental bureaucratic work.
 
 ## The discontinuity (2152-2475)
 
-During the Discontinuity, the hyperspace anomaly, once thought to be a fundamental principle and stable for use disappears suddenly. Suddenly, in the matter of seconds, the vast infrastructure that allowed an extra-solar civilization is gone, and large swaths of people and organizations have to deal with not only isolation, but the collapse of their way of life.
+During the Discontinuity, the hyperspace anomaly, once thought to be a fundamental principle and stable for use disappears suddenly. In a matter of seconds, the vast infrastructure that allowed an extra-solar civilization is gone, and large swaths of people and organizations have to deal with not only isolation, but the collapse of their way of life.
 
 *  The Hyperspace anomaly suddenly disappears in 2152, and trade routes, research, and governments collapse as not only the exchange of information and materials via FTL ships or FTL communication is no longer possible, but the AI systems once used to make the vast bureaucratic networks in governments possible no longer worked.
-* The Earth, and its the other home colonies descend into civil unrest, chaos, and war. Many solar corporations, governments, and organizations collapse during this time, and vast amounts of archives and history is lost during this time. The Earth, in this squabble, is rendered inhospitable due to lack of trade of necessary resources.
+* Earth and its the other home colonies descend into civil unrest, chaos, and war. Many solar corporations, governments, and organizations collapse during this time, along with vast amounts of archives and history being lost. Earth is rendered inhospitable due to the lack of trade of necessary resources.
 * The USSR collapses during this time, and many of its design bureaus that have spearheaded and influenced the early colonization efforts go with it. The USSR, and many other governments and organizations only survive by extra-solar colonies.
 * An uncountable number go missing, presumed dead as they are rendered trap in the interstellar void, trapped with only sub-light engines.
 
@@ -32,5 +32,5 @@ During Reclamation to present day, the Sol System is reclaimed under the ESCA, u
 *  In 2475, a new FTL principle is discovered independently in many systems, and through cooperation and communication facilitated by ESCA help the new technology is used to unite the most developed colonies back into the fold, willing or not.
 * A vast time of colonial reclamation occurs during these years, as many strategic systems are repaired, and trade routes and communication is set back up.
 * Countless of people make a living scavenging old, abandoned frontier worlds for working Expansion tech, pawning it off for millions.
-* In 2498, the first humaniform by Wraitheon is successfully designed and deployed after years of sponsorship and funding by the ESCA. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use.
+* In 2498, the first humaniform by Wraitheon is successfully designed and deployed after years of sponsorship and funding by ESCA. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use.
 * Near the start of the present, the reclamation of planets begins to slow down, as only the frontier worlds remain and begin to be brought into the fold. Salus is one of these frontier worlds and its reclamation is incredibly recent, with only initial solar corporation and ESCA outposts.
