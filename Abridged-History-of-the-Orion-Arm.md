@@ -24,15 +24,16 @@ During the Discontinuity, the hyperspace anomaly, once thought to be a fundament
 * Earth and its the other home colonies descend into civil unrest, chaos, and war. Many solar corporations, governments, and organizations collapse during this time, along with vast amounts of archives and history being lost. Earth is rendered inhospitable due to the lack of trade of necessary resources.
 * The USSR collapses during this time, and many of its design bureaus that have spearheaded and influenced the early colonization efforts go with it. The USSR, and many other governments and organizations only survive by extra-solar colonies.
 * An uncountable number go missing, presumed dead as they are rendered trap in the interstellar void, trapped with only sub-light engines.
+*2410 Key powers within the Solar System create the Ganymede Project, a research alliance whose goal is replicating the FTL technology built during the Hyperspace Expansion.
 
-## Reclamation to Present(2475-2530)
-During Reclamation to present day, the Sol System is reclaimed under the ESCA, uniting not only Earth under one flag, but the vast colonies in the Sol System; and with the advent of a new FTL engine, it seeks to cooperate with solar corporations to unite the lost extra-solar colonies under it’s flag as well.
+## Reclamation to Present(2475-2530) 
+The members of the Ganymede Project create ESCA with  the goal of restoring the united human civilization of the Hyperspace Expansion Age. Pursuing this goal, ESCA leads hundreds of exploration/colonization/conquest excursions and through diplomacy, guile or war, it manages to reclaim most human space in the span of 50 years. Very few extra solar polities prove powerful enough to resist ESCA and manage to retain their independence 
 
-*  In 2475, a new FTL principle is discovered independently in many systems, and through cooperation and communication facilitated by ESCA help the new technology is used to unite the most developed colonies back into the fold, willing or not.
-* A vast time of colonial reclamation occurs during these years, as many strategic systems are repaired, and trade routes and communication is set back up.
-* 2498, using  the first humaniform by Wraitheon is successfully designed and deployed after years of sponsorship and funding by ESCA. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use.
+* 2475 The Ganymede Project succeeds in creating a new FTL engine. The FTL communication technology of the Hyperspace Expansion proves impossible to replicate.  
+* 2482 Seeking to quell flaring conflicts during the recolonization of Alpha Centaury, the Ganymede Project is formalized into a deeper alliance, ESCA.
+* 2498 The first humanitarian robot is designed and deployed by Wraitheon. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use. 
 * 2525 Internal political friction within ESCA leads to a suspension of official reclamation efforts. Although by this date only the systems in the very fringes of human space remain uncontacted. Salus is among these uncontacted systems.
-* 2528 A minor exploration company first jumps into the Salus system. It confirms the total collapse of Hyperspace Expansion era colony within Salus IV, and in accordance with ESCA reclamation protocols the original owners of the colony: The Whately Corporation, are contacted to pay the survey fee and reclaim the system.
+* 2528 A minor exploration company arrives to the Salus system. It confirms the total collapse of Hyperspace Expansion era colony within Salus IV, and in accordance with ESCA reclamation protocols the original owners of the colony: The Whately Corporation, are contacted to pay the survey fee and reclaim the system.
 * 2529 Uninterested in actively developing the Salus system, The Whately Corporation begins leasing development and exploitation permits and allows the establishment of minor ESCA outposts within Salus IV.
-* 2529 Salus IV is quarantined. Rumors around the well preserved ruins found on the planet circulate and garner limited interest between scavengers in nearby sectors.
+* 2529 Salus IV is quarantined. Rumors about the well preserved ruins found on the planet circulate and garner limited interest between scavengers in nearby sectors.
 * 2530 The player accidentally or deliberately lands on Salus IV.
