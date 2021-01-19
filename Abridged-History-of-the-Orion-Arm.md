@@ -26,11 +26,12 @@ During the Discontinuity, the hyperspace anomaly, once thought to be a fundament
 * An uncountable number go missing, presumed dead as they are rendered trap in the interstellar void, trapped with only sub-light engines.
 
 ## Reclamation to Present(2475-2530)
-
-During Reclamation to present day, the Sol System is reclaimed under the ESCA, uniting not only Earth under one flag, but the vast colonies in the Sol System; and with the advent of a new FTL engine, it seeks to cooperate with solar corporations to unite the lost extra-solar colonies under it’s flag as well.
+HumanityDuring Reclamation to present day, the Sol System is reclaimed under the ESCA, uniting not only Earth under one flag, but the vast colonies in the Sol System; and with the advent of a new FTL engine, it seeks to cooperate with solar corporations to unite the lost extra-solar colonies under it’s flag as well.
 
 *  In 2475, a new FTL principle is discovered independently in many systems, and through cooperation and communication facilitated by ESCA help the new technology is used to unite the most developed colonies back into the fold, willing or not.
 * A vast time of colonial reclamation occurs during these years, as many strategic systems are repaired, and trade routes and communication is set back up.
+* 2498, using  the first humaniform by Wraitheon is successfully designed and deployed after years of sponsorship and funding by ESCA. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use.
 * Countless of people make a living scavenging old, abandoned frontier worlds for working Expansion tech, pawning it off for millions.
-* In 2498, the first humaniform by Wraitheon is successfully designed and deployed after years of sponsorship and funding by ESCA. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use.
 * Near the start of the present, the reclamation of planets begins to slow down, as only the frontier worlds remain and begin to be brought into the fold. Salus is one of these frontier worlds and its reclamation is incredibly recent, with only initial solar corporation and ESCA outposts.
+
+Timeline of Minor events
