@@ -31,8 +31,7 @@ During Reclamation to present day, the Sol System is reclaimed under the ESCA, u
 *  In 2475, a new FTL principle is discovered independently in many systems, and through cooperation and communication facilitated by ESCA help the new technology is used to unite the most developed colonies back into the fold, willing or not.
 * A vast time of colonial reclamation occurs during these years, as many strategic systems are repaired, and trade routes and communication is set back up.
 * 2498, using  the first humaniform by Wraitheon is successfully designed and deployed after years of sponsorship and funding by ESCA. A few years later, the schematic is rented by ENIAC to  make several heavily modified humaniforms for domestic use.
-
-* 2525 Internal political friction within ESCA leads to a suspension of official and active reclamation efforts. Although by this date only the systems in the very fringes of human space remain uncontacted. Salus is among these uncontacted systems.
+* 2525 Internal political friction within ESCA leads to a suspension of official reclamation efforts. Although by this date only the systems in the very fringes of human space remain uncontacted. Salus is among these uncontacted systems.
 * 2528 A minor exploration company first jumps into the Salus system. It confirms the total collapse of Hyperspace Expansion era colony within Salus IV, and in accordance with ESCA reclamation protocols the original owners of the colony: The Whately Corporation, are contacted to pay the survey fee and reclaim the system.
 * 2529 Uninterested in actively developing the Salus system, The Whately Corporation begins leasing development and exploitation permits and allows the establishment of minor ESCA outposts within Salus IV.
 * 2529 Salus IV is quarantined. Rumors around the well preserved ruins found on the planet circulate and garner limited interest between scavengers in nearby sectors.
