@@ -1,6 +1,6 @@
 This page list all the organizations that are mentioned in Aftershock back or that otherwise play an important role within the mod's lore.  (very early draft at this point)
 
-# Governments
+# Organizations
 
 ## The Powers of Earth
 Most actual earth governments crumbled or otherwise became unrecognizable during the FTL discontinuity, as such references to current governments should be avoided except for vague historical mentions. The currently active governments of Earth and the Solar System have no official presence in the frontier, and act mostly through UICA.
@@ -13,19 +13,31 @@ To note however, members of the UICA council do not need to be either important 
 
 The UICA in general, but especially its soldiers, are commonly referred to as 'jarheads' due to the unique shape of their space helmets.
 
-
 ### TsKBEM 
-A design bureau of the Soviet Union that was fairly prominent during the hyperspace expansion. The TskBEM  designed many of the landers, habitats, and robots that would be used to establish the first extrasolar colonies. Adapted or even original TsKBEM designs are still commonly seen within recently settled frontier worlds, where their ubiquitous design specs and relative ease of fabrication make them attractive to less fortunate colonists.
 
-The original colony of Salus IV  was partly build using surplus TsKBEM technology, and surviving robots and infrastructure can still be found around the planet.
+Starting out as a design bureau of the Soviet Union, TsKBEM started out as a manufacturer for USSR, designing ballistic missiles, launch vehicles, satellites, and other spacecraft. During the later years of the USSR, it started to shift towards a mixed economy, allowing TsKBEM to operate outside of the USSR for profit, and propelling it forward financially as it had a virtual monopoly on the transportation and construction of the Russian section of the ISS, with its only real competition being the United States NASA; with these factors, it was able to negotiate with the Soviet government to organize a merger between several design bureaus, including TsNII RTK. This, combined with its inflated income influx, meant that TsKBEM could afford to run it's own factories, allowing to transition from using leftover military technology, to being able to design its own tailored for other customers.
+
+From these steps, it was quick to see that TsKBEM was propelling itself to be among the exclusive group of solar corporations; aiding in the colonization of several extrasolar colonies, supplying rockets, landers, habitats, and robots. TsKBEM was so extensive that even today, long after TsKBEM dissolved, adapted or even original TsKBEM designs can still commonly be seen within recently settled frontier worlds, where their ubiquitous design specs and relative ease of fabrication make them attractive to less fortunate colonists.
 
 ### Mercurial Genomics
 
+Mercurial Genomics (or, less commonly known as Whately Core due to the prominence of the founding Whately family and their ongoing leadership in the corporation) is a solar corporation, specializing in Uplifts and Alterations. They became prominent before the Hyperspace Expansion thanks to their invention of domesticated pets that had enough intelligence and modified vocal cords to communicate at a limited level with people, termed "talkies." The profit of this invention, and many others helped fund a number of remote research stations across the solar system, and with the Hyperspace Expansion, to the rest of Orion's Arm. 
+
+Mercurial Genomics is known for pushing the limits of biological science with their corporate motto being "Worlds Without Boundaries", and the Whately family is known for the habit of exiling members of their family caught breaking UICA laws to remote systems.
+
+Mercurial's strange and unique uplifts continue to rake in profits across human space, both for their vanity; but as body guards or private soldiers.
+
+### PrepNet Phyle
+
+Less a organization or group, but more of a culture of people. They are survivalist that beg, borrow, or steal their way to abandoned colonies that seem unlikely to be reconquered, either because the original owners have vanished, or the colony is unlikely to be profitable for the solar corporation. These people spread out onto the edges of the frontier, enthusiastically squatting and building tiny kingdoms often consisting of just a couple families or few people. These mutual aid societies are wildly varied in their laws; influenced by the people who set them up, but they all share in a distrust for those that wish to impose restrictions upon new colonization efforts.
+
+One interesting note, is that Prepnet Phyle believes that a second FTL discontinuity is inevitable or imminent, and prepare for this by supplying and preparing their colonies with long-term isolation in mind.
+
 # Solar Corporations
-Vast corporations and conglomerates that formed when outer space was privatized during Earth's early space age. All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own private colonies, which in some cases, might span entire planets. 
+Solar Corporations are vast corporate entities and conglomerates that formed when outer space was privatized during Earth's early space age. All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own colonies which sometimes might span entire planets.
 
 The difference between the average, corporation and a Solar Corporation can be exemplified with as follows:
-* SpaceY owning the economic production of well populated  Galilean moon is a Solar Corporation.
+* SpaceY owning the economic production of well populated Galilean moon is a Solar Corporation.
 * SpaceY owning a large city in Ganymede and having a monopoly in space travel between it and Earth is a Solar Corporation in making.
 * SpaceY launching its own private missions to other planets is just a normal corporation.
 
@@ -34,10 +46,9 @@ The difference between the average, corporation and a Solar Corporation can be e
 * **Wraitheon Industries ltd.** A solar corporation created after the merging of many ancient American defense contractors.  Best known for manufacturing advanced combat drones.  
 * **EINAC Domestic Works**
 * **Mercurial Genomics**
-* 
 
 ## Other corporations
-Other smaller corporations mentioned within aftershock
+Other smaller corporations mentioned within Aftershock
 
 * Thistle Industries: An Earth based food and drink processing conglomerate. Briefly managed to patent the chemical formula of water in the late 21st century.
 * FoodCo: A widely spread fast-food franchise from before the discontinuity. Can have a similar feel to its vanilla counterpart, with heavy branding around the word FOOD and FOODPERSON. 
