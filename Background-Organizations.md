@@ -3,7 +3,7 @@ This page list all the organizations that are mentioned in Aftershock back or th
 # Organizations
 
 ## The Powers of Earth
-Most actual earth governments crumbled or otherwise became unrecognizable during the FTL discontinuity, as such references to current governments should be avoided except for vague historical mentions. The currently active governments of Earth and the Solar System have no official presence in the frontier, and act mostly through UICA.
+Most historical earth governments crumbled or otherwise became unrecognizable during the FTL discontinuity, as such references to current governments should be avoided except for vague historical mentions. The currently active governments of Earth and the Solar System have no official presence in the frontier, and act mostly through UICA.
 
 
 ### United Interstellar Coordination Agency [UICA]
