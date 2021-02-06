@@ -46,6 +46,7 @@ The difference between the average, corporation and a Solar Corporation can be e
 * **Wraitheon Industries ltd.** A solar corporation created after the merging of many ancient American defense contractors.  Best known for manufacturing advanced combat drones.  
 * **EINAC Domestic Works**
 * **Mercurial Genomics**
+* **TsKBEM**
 
 ## Other corporations
 Other smaller corporations mentioned within Aftershock
