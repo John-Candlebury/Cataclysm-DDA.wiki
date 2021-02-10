@@ -33,6 +33,11 @@ Less an organization or group, but more of a culture of people. They are surviva
 
 One interesting note, is that Prepnet Phyle believes that a second FTL discontinuity is inevitable or imminent, and prepare for this by supplying and preparing their colonies with long-term isolation in mind.
 
+### Wraitheon Industries ltd
+A solar corporation who's history dates back hundreds of years, back before many of the major solar corporations existed in even their infancy. However most if not all of Wraitheon's history is more comparable to folklore than actual historical documents; not only lost during the discontinuity but Wraitheon was one of the first Solar Corporations that quickly embraced the hyper-intelligent AIs, having all of its documentation stored and managed by several of the AIs and when they stopped working, the majority of the information managed by them was lost. All of it was either corrupted, esoterically encrypted in such a form that it would take thousands of years to crack, or just deleted. The only surviving real documentation from this period is a few lucky digital files, and the incredibly rare physical documentation. To say that this caused Wraitheon to suffer severe setbacks would be an understatement.
+
+What is known about Wraitheon is that in its pre-solar corporation days is that it used to be a defense contractor (or several that merged later on) that manufactured equipment, machines, robots; and later, ships for the military. Today, Wraitheon spans several solar systems and orbital habitats, and deep space stations, all used for manufacturing amenities for both private and public militaries; but also for private consumer use like security bots, and that its low number of employees, secretive leadership, and the cold unfeeling automation that all of its factories employ make it hard to decipher Wraitheon's goals and true values; but what is known is that the board of directors are perseverant in achieving their goals no matter what.
+
 # Solar Corporations
 Solar Corporations are vast corporate entities and conglomerates that formed when outer space was privatized during Earth's early space age. All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own colonies which sometimes might span entire planets.
 
