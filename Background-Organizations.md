@@ -29,7 +29,7 @@ Mercurial's strange and unique uplifts continue to rake in profits across human 
 
 ### PrepNet Phyle
 
-Less an organization or group, but more of a culture of people. They are survivalists that beg, borrow, or steal their way to abandoned colonies that seem unlikely to be reconquered, either because the original owners have vanished, or the colony is unlikely to be profitable for the solar corporation. These people spread out onto the edges of the frontier, enthusiastically squatting and building tiny kingdoms often consisting of just a couple families or few people. These mutual aid societies are wildly varied in their laws; influenced by the people who set them up, but they all share in a distrust for those that wish to impose restrictions upon new colonization efforts.
+Less an organization or group, but more of a subculture of people. They are survivalists that beg, borrow, or steal their way to abandoned colonies that seem unlikely to be reconquered, either because the original owners have vanished, or the colony is unlikely to be profitable for the solar corporation that theoretically owns it. These people spread out onto the edges of the frontier, enthusiastically squatting and building tiny kingdoms often consisting of just a couple families or few people. These mutual aid societies are wildly varied in their laws; influenced by the people who set them up, but they all share in a distrust for those that wish to impose restrictions upon new colonization efforts.
 
 One interesting note, is that Prepnet Phyle believes that a second FTL discontinuity is inevitable or imminent, and prepare for this by supplying and preparing their colonies with long-term isolation in mind.
 
@@ -54,7 +54,7 @@ The difference between the average, corporation and a Solar Corporation can be e
 * **Mercurial Genomics** 
 * **TsKBEM**
 
-## Other corporations
+## Minor corporations
 Other smaller corporations mentioned within Aftershock
 
 * Thistle Industries: An Earth based food and drink processing conglomerate. Briefly managed to patent the chemical formula of water in the late 21st century.
