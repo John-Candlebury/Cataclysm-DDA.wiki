@@ -12,11 +12,11 @@ Another important factor to consider is that lasers are the principal 'renewable
 
 Laser weapon damage stats
 
--Max damage per turn: 20/50/120 for light medium and heavy weapons respectively
--Max ammo efficiency per unit of damage 2/1.5/1 kj.
--Maximum range 15/40/60
--Average volume 1.5/5/15 liters
--Average Weight 2/4/12 kg
+* Max damage per turn: 20/50/120 for light medium and heavy weapons respectively
+* Max ammo efficiency per unit of damage 2/1.5/1 kj.
+* Maximum range 15/40/60
+* Average volume 1.5/5/15 liters
+* Average Weight 2/4/12 kg
 
 ### Plasma 
 Plasma weapons are short range and high damage, and might additionally produce low range explosions or fireballs. Plasma weapons should be bulkier and heavier compared to other weapon types and have relatively shallow magazines with slow reload times, and thus requiring well planed reloading . The high AOE damage should make them dangerous to use during close combat.
