@@ -12,11 +12,11 @@ Another important factor to consider is that lasers are the principal 'renewable
 
 Laser weapon damage stats
 
-* Max damage per turn: `20 / 50 / 120` for `light /medium / heavy` weapons respectively
-* Max ammo efficiency per unit of damage `2kj / 1.5kj / 1kj` .
-* Maximum range `15 /40 / 60`
-* Average volume `1.5 / 5 / 15` liters
-* Average Weight `2 / 4 / 12` kg
+* Max damage per turn: `20 / 50 / 120` for `light /medium / heavy` weapons respectively.
+* Max ammo efficiency per unit of damage `2kj / 1.5kj / 1kj`.
+* Maximum range `15 / 40 / 60`.
+* Average volume `1.5l / 5l / 15l`.
+* Average Weight `2kg / 4kg / 12kg`. 
 * Minimum reload time 200/200/300 moves.
 
 ### Plasma 
