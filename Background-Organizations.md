@@ -1,4 +1,4 @@
-This page list all the organizations that are mentioned in Aftershock back or that otherwise play an important role within the mod's lore.  (very early draft at this point)
+This page list all the organizations that are mentioned in Aftershock background or that otherwise play an important role within the mod's lore.  (very early draft at this point)
 
 # Organizations
 
