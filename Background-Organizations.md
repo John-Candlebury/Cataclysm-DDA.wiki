@@ -19,13 +19,6 @@ Starting out as a design bureau of the Soviet Union, TsKBEM started out as a man
 
 From these steps, it was quick to see that TsKBEM was propelling itself to be among the exclusive group of solar corporations; aiding in the colonization of several extrasolar colonies, supplying rockets, landers, habitats, and robots. TsKBEM was so extensive that even today, long after TsKBEM dissolved, adapted or even original TsKBEM designs can still commonly be seen within recently settled frontier worlds, where their ubiquitous design specs and relative ease of fabrication make them attractive to less fortunate colonists.
 
-### Mercurial Genomics
-
-Mercurial Genomics (or, less commonly known as Whately Corp due to the prominence of the founding Whately family and their ongoing leadership in the corporation) is a solar corporation, specializing in Uplifts and Alterations. They became prominent before the Hyperspace Expansion thanks to their invention of domesticated pets that had enough intelligence and modified vocal cords to communicate at a limited level with people, termed "talkies." The profit of this invention, and many others helped fund a number of remote research stations across the solar system, and with the Hyperspace Expansion, to the rest of Orion's Arm. 
-
-Mercurial Genomics is known for pushing the limits of biological science with their corporate motto being "Worlds Without Boundaries", and the Whately family is known for the habit of exiling members of their family caught breaking UICA laws to remote systems.
-
-Mercurial's strange and unique uplifts continue to rake in profits across human space, both for their vanity; but also as body guards or private soldiers.
 
 ### PrepNet Phyle
 
@@ -33,11 +26,6 @@ Less an organization or group, but more of a subculture of people. They are surv
 
 One interesting note, is that Prepnet Phyle believes that a second FTL discontinuity is inevitable or imminent, and prepare for this by supplying and preparing their colonies with long-term isolation in mind.
 
-### Wraitheon Industries ltd
-
-A vast industrial conglomerate whose origins can be traced back to Earth's Early Space Age, Wraitheon specializes in cutting-edge robotics, AI solutions, and exotic military hardware. Although deeply lessened after the loss of its in-house hypercomm AI technologies during the discontinuity, the company still controls a sizeable portion of the Solar System's deteriorated industrial base, and is one of the Key powers and main suppliers of UICA (although of course they have no qualms about selling military hardware to other clients). The public knows little else about the current goals and operations of Wraitheon, for the corporation is heavily automated and its few human elements are infamously secretive; and even less about its history, for much of its public records where lost or purposefully obscured in the centuries following the discontinuity.
-
-Out of public view, the enigmatic leaders of Wraitheon fashion themselves as the rightful heirs, keepers and re-builders of the advanced technology developed during The late Hyperspace Era. Shielded behind UICA they obsessively scourge the frontier for technologies at the expense of almost anything else, in a desperate search of the keys to re-ignite Singularity before they degrade into uselessness. At their best, their chartered explorers and robotic ancillaries cooperate, research and trade knowledge with newfound-worlds for the betterment of all. At their worst, they raze and subjugate the same worlds just to ensure access to what little advanced technology they possessed; for if some must be sacrificed to reclaim mankind's lost knowledge, then they will be.
 
 # Solar Corporations
 Solar Corporations are vast corporate entities and conglomerates that formed when outer space was privatized during Earth's early space age. All solar corporations are space industry giants, they build ships and orbital foundries, manage interstellar shipping, and control their own colonies which sometimes might span entire planets.
@@ -53,6 +41,21 @@ The difference between the average, corporation and a Solar Corporation can be e
 * **EINAC Domestic Works**
 * **Mercurial Genomics** 
 * **TsKBEM**
+
+### Mercurial Genomics
+
+Mercurial Genomics (or, less commonly known as Whately Corp due to the prominence of the founding Whately family and their ongoing leadership in the corporation) is a solar corporation, specializing in Uplifts and Alterations. They became prominent before the Hyperspace Expansion thanks to their invention of domesticated pets that had enough intelligence and modified vocal cords to communicate at a limited level with people, termed "talkies." The profit of this invention, and many others helped fund a number of remote research stations across the solar system, and with the Hyperspace Expansion, to the rest of Orion's Arm. 
+
+Mercurial Genomics is known for pushing the limits of biological science with their corporate motto being "Worlds Without Boundaries", and the Whately family is known for the habit of exiling members of their family caught breaking UICA laws to remote systems.
+
+Mercurial's strange and unique uplifts continue to rake in profits across human space, both for their vanity; but also as body guards or private soldiers.
+
+### Wraitheon Industries ltd
+
+A vast industrial conglomerate whose origins can be traced back to Earth's Early Space Age, Wraitheon specializes in cutting-edge robotics, AI solutions, and exotic military hardware. Although deeply lessened after the loss of its in-house hypercomm AI technologies during the discontinuity, the company still controls a sizeable portion of the Solar System's deteriorated industrial base, and is one of the Key powers and main suppliers of UICA (although of course they have no qualms about selling military hardware to other clients). The public knows little else about the current goals and operations of Wraitheon, for the corporation is heavily automated and its few human elements are infamously secretive; and even less about its history, for much of its public records where lost or purposefully obscured in the centuries following the discontinuity.
+
+Out of public view, the enigmatic leaders of Wraitheon fashion themselves as the rightful heirs, keepers and re-builders of the advanced technology developed during The late Hyperspace Era. Shielded behind UICA they obsessively scourge the frontier for technologies at the expense of almost anything else, in a desperate search of the keys to re-ignite Singularity before they degrade into uselessness. At their best, their chartered explorers and robotic ancillaries cooperate, research and trade knowledge with newfound-worlds for the betterment of all. At their worst, they raze and subjugate the same worlds just to ensure access to what little advanced technology they possessed; for if some must be sacrificed to reclaim mankind's lost knowledge, then they will be.
+
 
 ## Minor corporations
 Other smaller corporations mentioned within Aftershock
